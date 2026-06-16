@@ -1,0 +1,51 @@
+Vendor_ID,Vendor_Name,Vendor_Category,Vendor_Location,Annual_Supply_Value_INR,Lead_Time_Days,Delivery_Success_Rate,Backup_Vendor_Available,Criticality_Level,Reorder_Lead_Time_Days
+V001,"Rodriguez, Figueroa and Sanchez",Electronics,Mumbai,41913810,10,68.9,Yes,Low,3
+V002,Doyle Ltd,Glass,Pune,8999315,5,68.7,Yes,Low,2
+V003,"Mcclain, Miller and Henderson",Glass,Coimbatore,65291817,21,71.1,Yes,High,15
+V004,Davis and Sons,Paint,Stuttgart,25868105,9,98.2,No,High,2
+V005,"Guzman, Hoffman and Baldwin",Glass,Bengaluru,53181396,30,73.7,No,High,25
+V006,"Gardner, Robinson and Lawrence",Logistics,Chicago,21753883,15,63.1,No,Low,11
+V007,Blake and Sons,Paint,Houston,30808537,25,62.8,Yes,Medium,4
+V008,"Henderson, Ramirez and Lewis",Rubber,Bengaluru,56019678,11,78.1,No,High,7
+V009,Garcia-James,Paint,Jamshedpur,94949389,11,88.0,Yes,Low,4
+V010,Abbott-Munoz,Rubber,Hyderabad,67043515,15,70.8,Yes,Low,7
+V011,Blair PLC,Steel,Coimbatore,9308421,28,72.6,No,High,8
+V012,Dudley Group,Paint,Jamshedpur,92971488,18,75.8,No,High,10
+V013,Arnold Ltd,Packaging,Coimbatore,80345555,20,70.5,No,Low,14
+V014,"Mcclure, Ward and Lee",Paint,Coimbatore,23566572,19,79.7,Yes,High,6
+V015,Williams and Sons,Packaging,Shenzhen,61661351,22,62.5,No,Low,16
+V016,Galloway-Wyatt,Plastics,Chicago,6540956,24,88.8,No,Low,12
+V017,James Group,Electronics,Munich,63353204,8,78.1,No,Low,3
+V018,"Flowers, Martin and Kelly",Electronics,Shanghai,45056581,29,85.5,Yes,High,13
+V019,"Adams, Zuniga and Wong",Packaging,Chicago,76182864,3,83.9,No,High,2
+V020,"Reid, Ferguson and Sanchez",Paint,Munich,37138745,4,69.6,Yes,High,3
+V021,Gray-Mayo,Electronics,Chicago,21879290,7,86.3,Yes,Medium,6
+V022,"Watts, Robinson and Nguyen",Glass,Jamshedpur,77383095,27,89.1,Yes,Low,11
+V023,Perez Inc,Glass,Shenzhen,92225156,14,77.5,No,High,5
+V024,Morales-Jones,Rubber,Chennai,50377076,3,83.5,Yes,Low,2
+V025,"Walter, Edwards and Rios",Steel,Chennai,89705205,4,69.1,Yes,Medium,2
+V026,Wilkerson-Day,Rubber,Stuttgart,94788677,18,68.5,Yes,Low,17
+V027,Baker and Sons,Rubber,Hiroshima,59634663,9,63.8,No,Medium,5
+V028,"Hoffman, Baker and Richards",Glass,Nagoya,12270733,24,86.1,Yes,High,14
+V029,"Ross, Robinson and Bright",Paint,Bengaluru,38374088,9,67.6,No,High,5
+V030,"Snyder, Campos and Callahan",Packaging,Stuttgart,67092888,10,94.9,Yes,Medium,3
+V031,Burton Ltd,Steel,Shanghai,77556484,29,60.6,Yes,High,7
+V032,Carlson-Cruz,Glass,Hiroshima,69606833,9,94.5,Yes,High,5
+V033,"Ferrell, Rice and Maddox",Steel,Tokyo,40594951,28,91.3,No,Medium,24
+V034,Frazier Inc,Logistics,Ahmedabad,30487660,12,68.7,Yes,Low,10
+V035,"Dyer, Potter and Mack",Steel,Tianjin,47091325,4,62.0,No,Low,2
+V036,Rodriguez-Graham,Steel,Detroit,15752378,30,67.4,Yes,Low,29
+V037,Smith-Bowen,Rubber,Tokyo,21090908,21,69.8,Yes,Low,4
+V038,"Baker, Mason and White",Glass,Shenzhen,83339168,21,80.9,No,High,12
+V039,Harrell LLC,Rubber,Stuttgart,58121477,7,86.8,No,Medium,4
+V040,"Romero, Gonzalez and Brooks",Electronics,Mumbai,66510041,22,99.8,Yes,High,19
+V041,Ryan PLC,Rubber,Detroit,40594597,7,97.2,Yes,High,4
+V042,George Group,Plastics,Hyderabad,63812137,29,81.7,No,Low,27
+V043,Rodriguez LLC,Steel,Shenzhen,79437458,12,97.2,Yes,High,6
+V044,Allen-Allen,Electronics,Bengaluru,79252420,7,70.9,Yes,Low,4
+V045,"Arroyo, Miller and Tucker",Rubber,Shenzhen,90125977,30,70.5,No,Medium,29
+V046,Spence PLC,Steel,Chennai,90132217,16,93.1,Yes,High,7
+V047,Anderson Group,Packaging,Shanghai,40159040,8,89.6,No,Low,2
+V048,"Martin, Rose and Obrien",Electronics,Chennai,97747083,7,81.8,No,Low,6
+V049,Hickman Ltd,Packaging,Osaka,22105448,4,72.3,Yes,Medium,2
+V050,"Harris, Collins and Carney",Rubber,Shenzhen,18796726,14,91.1,No,Low,13
